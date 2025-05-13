@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -61,6 +62,22 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
+				},
+				fraud: {
+					low: '#4ade80',
+					medium: '#fbbf24',
+					high: '#f87171',
+					critical: '#ef4444',
+				},
+				brand: {
+					purple: {
+						100: '#E5DEFF',
+						200: '#C5B6FF',
+						300: '#9B87F5',
+						400: '#7E69AB',
+						500: '#6E59A5',
+						600: '#1A1F2C',
+					}
 				}
 			},
 			borderRadius: {
@@ -84,11 +101,21 @@ export default {
 					to: {
 						height: '0'
 					}
-				}
+				},
+				pulse: {
+					'0%, 100%': { opacity: '1' },
+					'50%': { opacity: '0.5' },
+				},
+				ripple: {
+					'0%': { transform: 'scale(0.8)', opacity: '1' },
+					'100%': { transform: 'scale(2)', opacity: '0' },
+				},
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				pulse: 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+				ripple: 'ripple 1s ease-out infinite',
 			}
 		}
 	},
