@@ -16,7 +16,7 @@ const Navbar = () => {
       <div className="flex items-center h-16 px-4 md:px-6 justify-between">
         <div className="flex items-center gap-2">
           <div className="flex items-center">
-            <div className="size-9 rounded-full bg-gradient-to-br from-brand-purple-300 to-brand-purple-500 flex items-center justify-center mr-2">
+            <div className="size-9 rounded-full bg-gradient-to-br from-primary/60 to-primary flex items-center justify-center mr-2">
               <span className="font-bold text-white text-lg">FS</span>
             </div>
             <h1 className="text-lg font-bold">FraudSense</h1>
@@ -72,14 +72,14 @@ const Navbar = () => {
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" className="relative rounded-full h-9 w-9">
-                <div className="rounded-full bg-brand-purple-100 flex items-center justify-center h-9 w-9 text-brand-purple-500 text-sm font-semibold">
+                <div className="rounded-full bg-primary/10 flex items-center justify-center h-9 w-9 text-primary text-sm font-semibold">
                   AD
                 </div>
               </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end">
               <div className="flex items-center justify-start p-2">
-                <div className="rounded-full bg-brand-purple-100 flex items-center justify-center h-8 w-8 text-brand-purple-500 text-sm font-semibold mr-2">
+                <div className="rounded-full bg-primary/10 flex items-center justify-center h-8 w-8 text-primary text-sm font-semibold mr-2">
                   AD
                 </div>
                 <div className="flex flex-col">

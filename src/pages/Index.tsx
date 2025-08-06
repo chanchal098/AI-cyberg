@@ -36,13 +36,13 @@ const Index = () => {
               <StatCard
                 title="Active Threats"
                 value={14}
-                icon={<ShieldAlert className="h-4 w-4 text-brand-purple-300" />}
+                icon={<ShieldAlert className="h-4 w-4 text-primary" />}
                 trend={{ value: "12%", positive: false }}
               />
               <StatCard
                 title="Risk Alerts"
                 value={28}
-                icon={<AlertCircle className="h-4 w-4 text-amber-500" />}
+                icon={<AlertCircle className="h-4 w-4 text-yellow-500" />}
                 trend={{ value: "8%", positive: false }}
               />
               <StatCard
